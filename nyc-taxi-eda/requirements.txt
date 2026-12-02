@@ -1,0 +1,7 @@
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==22.0.0
+matplotlib==3.10.8
+pytest==9.0.2
+nbconvert==7.17.0
+ipykernel==7.1.0

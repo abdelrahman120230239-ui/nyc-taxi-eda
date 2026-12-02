@@ -1,0 +1,5 @@
+,flagged_raw,excluded_sequentially
+duplicate,0,0
+missing_timestamp,0,0
+pickup_outside_period,9,9
+nonpositive_duration,1089,1089
